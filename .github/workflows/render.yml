@@ -9,10 +9,16 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg chromium-browser
-      - run: npm install
+      
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg chromium-browser
+          npm install
+      
       - name: Render & Upload
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
