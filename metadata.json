@@ -1,0 +1,8 @@
+{
+  "name": "ai-video-renderer",
+  "description": "AI video rendering pipeline using Remotion",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
